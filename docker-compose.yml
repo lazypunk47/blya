@@ -1,0 +1,658 @@
+x-bot-template: &bot_template
+  image: my-telegram-bot:latest
+  restart: unless-stopped
+  environment:
+    DB_PATH: /data/bot.db
+
+services:
+  bot1:
+    <<: *bot_template
+    container_name: bot1
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT1_BOT_TOKEN:?set BOT1_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT1_ADMIN_ID:?set BOT1_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT1_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT1_CHANNEL_LINK:-}
+    volumes:
+      - bot1_data:/data
+
+  bot2:
+    <<: *bot_template
+    container_name: bot2
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT2_BOT_TOKEN:?set BOT2_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT2_ADMIN_ID:?set BOT2_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT2_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT2_CHANNEL_LINK:-}
+    volumes:
+      - bot2_data:/data
+
+  bot3:
+    <<: *bot_template
+    container_name: bot3
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT3_BOT_TOKEN:?set BOT3_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT3_ADMIN_ID:?set BOT3_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT3_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT3_CHANNEL_LINK:-}
+    volumes:
+      - bot3_data:/data
+
+  bot4:
+    <<: *bot_template
+    container_name: bot4
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT4_BOT_TOKEN:?set BOT4_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT4_ADMIN_ID:?set BOT4_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT4_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT4_CHANNEL_LINK:-}
+    volumes:
+      - bot4_data:/data
+
+  bot5:
+    <<: *bot_template
+    container_name: bot5
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT5_BOT_TOKEN:?set BOT5_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT5_ADMIN_ID:?set BOT5_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT5_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT5_CHANNEL_LINK:-}
+    volumes:
+      - bot5_data:/data
+
+  bot6:
+    <<: *bot_template
+    container_name: bot6
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT6_BOT_TOKEN:?set BOT6_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT6_ADMIN_ID:?set BOT6_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT6_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT6_CHANNEL_LINK:-}
+    volumes:
+      - bot6_data:/data
+
+  bot7:
+    <<: *bot_template
+    container_name: bot7
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT7_BOT_TOKEN:?set BOT7_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT7_ADMIN_ID:?set BOT7_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT7_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT7_CHANNEL_LINK:-}
+    volumes:
+      - bot7_data:/data
+
+  bot8:
+    <<: *bot_template
+    container_name: bot8
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT8_BOT_TOKEN:?set BOT8_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT8_ADMIN_ID:?set BOT8_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT8_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT8_CHANNEL_LINK:-}
+    volumes:
+      - bot8_data:/data
+
+  bot9:
+    <<: *bot_template
+    container_name: bot9
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT9_BOT_TOKEN:?set BOT9_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT9_ADMIN_ID:?set BOT9_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT9_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT9_CHANNEL_LINK:-}
+    volumes:
+      - bot9_data:/data
+
+  bot10:
+    <<: *bot_template
+    container_name: bot10
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT10_BOT_TOKEN:?set BOT10_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT10_ADMIN_ID:?set BOT10_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT10_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT10_CHANNEL_LINK:-}
+    volumes:
+      - bot10_data:/data
+
+  bot11:
+    <<: *bot_template
+    container_name: bot11
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT11_BOT_TOKEN:?set BOT11_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT11_ADMIN_ID:?set BOT11_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT11_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT11_CHANNEL_LINK:-}
+    volumes:
+      - bot11_data:/data
+
+  bot12:
+    <<: *bot_template
+    container_name: bot12
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT12_BOT_TOKEN:?set BOT12_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT12_ADMIN_ID:?set BOT12_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT12_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT12_CHANNEL_LINK:-}
+    volumes:
+      - bot12_data:/data
+
+  bot13:
+    <<: *bot_template
+    container_name: bot13
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT13_BOT_TOKEN:?set BOT13_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT13_ADMIN_ID:?set BOT13_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT13_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT13_CHANNEL_LINK:-}
+    volumes:
+      - bot13_data:/data
+
+  bot14:
+    <<: *bot_template
+    container_name: bot14
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT14_BOT_TOKEN:?set BOT14_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT14_ADMIN_ID:?set BOT14_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT14_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT14_CHANNEL_LINK:-}
+    volumes:
+      - bot14_data:/data
+
+  bot15:
+    <<: *bot_template
+    container_name: bot15
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT15_BOT_TOKEN:?set BOT15_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT15_ADMIN_ID:?set BOT15_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT15_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT15_CHANNEL_LINK:-}
+    volumes:
+      - bot15_data:/data
+
+  bot16:
+    <<: *bot_template
+    container_name: bot16
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT16_BOT_TOKEN:?set BOT16_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT16_ADMIN_ID:?set BOT16_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT16_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT16_CHANNEL_LINK:-}
+    volumes:
+      - bot16_data:/data
+
+  bot17:
+    <<: *bot_template
+    container_name: bot17
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT17_BOT_TOKEN:?set BOT17_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT17_ADMIN_ID:?set BOT17_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT17_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT17_CHANNEL_LINK:-}
+    volumes:
+      - bot17_data:/data
+
+  bot18:
+    <<: *bot_template
+    container_name: bot18
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT18_BOT_TOKEN:?set BOT18_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT18_ADMIN_ID:?set BOT18_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT18_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT18_CHANNEL_LINK:-}
+    volumes:
+      - bot18_data:/data
+
+  bot19:
+    <<: *bot_template
+    container_name: bot19
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT19_BOT_TOKEN:?set BOT19_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT19_ADMIN_ID:?set BOT19_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT19_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT19_CHANNEL_LINK:-}
+    volumes:
+      - bot19_data:/data
+
+  bot20:
+    <<: *bot_template
+    container_name: bot20
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT20_BOT_TOKEN:?set BOT20_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT20_ADMIN_ID:?set BOT20_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT20_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT20_CHANNEL_LINK:-}
+    volumes:
+      - bot20_data:/data
+
+  bot21:
+    <<: *bot_template
+    container_name: bot21
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT21_BOT_TOKEN:?set BOT21_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT21_ADMIN_ID:?set BOT21_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT21_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT21_CHANNEL_LINK:-}
+    volumes:
+      - bot21_data:/data
+
+  bot22:
+    <<: *bot_template
+    container_name: bot22
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT22_BOT_TOKEN:?set BOT22_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT22_ADMIN_ID:?set BOT22_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT22_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT22_CHANNEL_LINK:-}
+    volumes:
+      - bot22_data:/data
+
+  bot23:
+    <<: *bot_template
+    container_name: bot23
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT23_BOT_TOKEN:?set BOT23_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT23_ADMIN_ID:?set BOT23_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT23_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT23_CHANNEL_LINK:-}
+    volumes:
+      - bot23_data:/data
+
+  bot24:
+    <<: *bot_template
+    container_name: bot24
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT24_BOT_TOKEN:?set BOT24_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT24_ADMIN_ID:?set BOT24_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT24_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT24_CHANNEL_LINK:-}
+    volumes:
+      - bot24_data:/data
+
+  bot25:
+    <<: *bot_template
+    container_name: bot25
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT25_BOT_TOKEN:?set BOT25_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT25_ADMIN_ID:?set BOT25_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT25_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT25_CHANNEL_LINK:-}
+    volumes:
+      - bot25_data:/data
+
+  bot26:
+    <<: *bot_template
+    container_name: bot26
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT26_BOT_TOKEN:?set BOT26_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT26_ADMIN_ID:?set BOT26_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT26_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT26_CHANNEL_LINK:-}
+    volumes:
+      - bot26_data:/data
+
+  bot27:
+    <<: *bot_template
+    container_name: bot27
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT27_BOT_TOKEN:?set BOT27_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT27_ADMIN_ID:?set BOT27_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT27_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT27_CHANNEL_LINK:-}
+    volumes:
+      - bot27_data:/data
+
+  bot28:
+    <<: *bot_template
+    container_name: bot28
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT28_BOT_TOKEN:?set BOT28_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT28_ADMIN_ID:?set BOT28_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT28_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT28_CHANNEL_LINK:-}
+    volumes:
+      - bot28_data:/data
+
+  bot29:
+    <<: *bot_template
+    container_name: bot29
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT29_BOT_TOKEN:?set BOT29_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT29_ADMIN_ID:?set BOT29_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT29_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT29_CHANNEL_LINK:-}
+    volumes:
+      - bot29_data:/data
+
+  bot30:
+    <<: *bot_template
+    container_name: bot30
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT30_BOT_TOKEN:?set BOT30_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT30_ADMIN_ID:?set BOT30_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT30_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT30_CHANNEL_LINK:-}
+    volumes:
+      - bot30_data:/data
+
+  bot31:
+    <<: *bot_template
+    container_name: bot31
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT31_BOT_TOKEN:?set BOT31_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT31_ADMIN_ID:?set BOT31_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT31_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT31_CHANNEL_LINK:-}
+    volumes:
+      - bot31_data:/data
+
+  bot32:
+    <<: *bot_template
+    container_name: bot32
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT32_BOT_TOKEN:?set BOT32_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT32_ADMIN_ID:?set BOT32_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT32_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT32_CHANNEL_LINK:-}
+    volumes:
+      - bot32_data:/data
+
+  bot33:
+    <<: *bot_template
+    container_name: bot33
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT33_BOT_TOKEN:?set BOT33_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT33_ADMIN_ID:?set BOT33_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT33_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT33_CHANNEL_LINK:-}
+    volumes:
+      - bot33_data:/data
+
+  bot34:
+    <<: *bot_template
+    container_name: bot34
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT34_BOT_TOKEN:?set BOT34_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT34_ADMIN_ID:?set BOT34_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT34_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT34_CHANNEL_LINK:-}
+    volumes:
+      - bot34_data:/data
+
+  bot35:
+    <<: *bot_template
+    container_name: bot35
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT35_BOT_TOKEN:?set BOT35_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT35_ADMIN_ID:?set BOT35_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT35_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT35_CHANNEL_LINK:-}
+    volumes:
+      - bot35_data:/data
+
+  bot36:
+    <<: *bot_template
+    container_name: bot36
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT36_BOT_TOKEN:?set BOT36_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT36_ADMIN_ID:?set BOT36_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT36_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT36_CHANNEL_LINK:-}
+    volumes:
+      - bot36_data:/data
+
+  bot37:
+    <<: *bot_template
+    container_name: bot37
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT37_BOT_TOKEN:?set BOT37_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT37_ADMIN_ID:?set BOT37_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT37_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT37_CHANNEL_LINK:-}
+    volumes:
+      - bot37_data:/data
+
+  bot38:
+    <<: *bot_template
+    container_name: bot38
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT38_BOT_TOKEN:?set BOT38_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT38_ADMIN_ID:?set BOT38_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT38_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT38_CHANNEL_LINK:-}
+    volumes:
+      - bot38_data:/data
+
+  bot39:
+    <<: *bot_template
+    container_name: bot39
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT39_BOT_TOKEN:?set BOT39_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT39_ADMIN_ID:?set BOT39_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT39_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT39_CHANNEL_LINK:-}
+    volumes:
+      - bot39_data:/data
+
+  bot40:
+    <<: *bot_template
+    container_name: bot40
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT40_BOT_TOKEN:?set BOT40_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT40_ADMIN_ID:?set BOT40_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT40_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT40_CHANNEL_LINK:-}
+    volumes:
+      - bot40_data:/data
+
+  bot41:
+    <<: *bot_template
+    container_name: bot41
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT41_BOT_TOKEN:?set BOT41_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT41_ADMIN_ID:?set BOT41_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT41_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT41_CHANNEL_LINK:-}
+    volumes:
+      - bot41_data:/data
+
+  bot42:
+    <<: *bot_template
+    container_name: bot42
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT42_BOT_TOKEN:?set BOT42_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT42_ADMIN_ID:?set BOT42_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT42_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT42_CHANNEL_LINK:-}
+    volumes:
+      - bot42_data:/data
+
+  bot43:
+    <<: *bot_template
+    container_name: bot43
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT43_BOT_TOKEN:?set BOT43_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT43_ADMIN_ID:?set BOT43_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT43_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT43_CHANNEL_LINK:-}
+    volumes:
+      - bot43_data:/data
+
+  bot44:
+    <<: *bot_template
+    container_name: bot44
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT44_BOT_TOKEN:?set BOT44_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT44_ADMIN_ID:?set BOT44_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT44_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT44_CHANNEL_LINK:-}
+    volumes:
+      - bot44_data:/data
+
+  bot45:
+    <<: *bot_template
+    container_name: bot45
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT45_BOT_TOKEN:?set BOT45_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT45_ADMIN_ID:?set BOT45_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT45_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT45_CHANNEL_LINK:-}
+    volumes:
+      - bot45_data:/data
+
+  bot46:
+    <<: *bot_template
+    container_name: bot46
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT46_BOT_TOKEN:?set BOT46_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT46_ADMIN_ID:?set BOT46_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT46_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT46_CHANNEL_LINK:-}
+    volumes:
+      - bot46_data:/data
+
+  bot47:
+    <<: *bot_template
+    container_name: bot47
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT47_BOT_TOKEN:?set BOT47_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT47_ADMIN_ID:?set BOT47_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT47_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT47_CHANNEL_LINK:-}
+    volumes:
+      - bot47_data:/data
+
+  bot48:
+    <<: *bot_template
+    container_name: bot48
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT48_BOT_TOKEN:?set BOT48_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT48_ADMIN_ID:?set BOT48_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT48_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT48_CHANNEL_LINK:-}
+    volumes:
+      - bot48_data:/data
+
+  bot49:
+    <<: *bot_template
+    container_name: bot49
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT49_BOT_TOKEN:?set BOT49_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT49_ADMIN_ID:?set BOT49_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT49_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT49_CHANNEL_LINK:-}
+    volumes:
+      - bot49_data:/data
+
+  bot50:
+    <<: *bot_template
+    container_name: bot50
+    environment:
+      DB_PATH: /data/bot.db
+      BOT_TOKEN: ${BOT50_BOT_TOKEN:?set BOT50_BOT_TOKEN in .env}
+      ADMIN_ID: ${BOT50_ADMIN_ID:?set BOT50_ADMIN_ID in .env}
+      CHANNEL_ID: ${BOT50_CHANNEL_ID:-}
+      CHANNEL_LINK: ${BOT50_CHANNEL_LINK:-}
+    volumes:
+      - bot50_data:/data
+
+volumes:
+  bot1_data:
+  bot2_data:
+  bot3_data:
+  bot4_data:
+  bot5_data:
+  bot6_data:
+  bot7_data:
+  bot8_data:
+  bot9_data:
+  bot10_data:
+  bot11_data:
+  bot12_data:
+  bot13_data:
+  bot14_data:
+  bot15_data:
+  bot16_data:
+  bot17_data:
+  bot18_data:
+  bot19_data:
+  bot20_data:
+  bot21_data:
+  bot22_data:
+  bot23_data:
+  bot24_data:
+  bot25_data:
+  bot26_data:
+  bot27_data:
+  bot28_data:
+  bot29_data:
+  bot30_data:
+  bot31_data:
+  bot32_data:
+  bot33_data:
+  bot34_data:
+  bot35_data:
+  bot36_data:
+  bot37_data:
+  bot38_data:
+  bot39_data:
+  bot40_data:
+  bot41_data:
+  bot42_data:
+  bot43_data:
+  bot44_data:
+  bot45_data:
+  bot46_data:
+  bot47_data:
+  bot48_data:
+  bot49_data:
+  bot50_data:
